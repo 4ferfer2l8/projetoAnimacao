@@ -2,6 +2,8 @@
 
 Projeto Final da Disciplina **Animação 2D II**
 
+_Maria Fernanda Testai_
+
 ## Descrição do Projeto
 
 Criação do conjunto de animações de um personagem bípede para jogos 2D, desenhado e animado no **Krita** e implementado na **Unity 6**.
@@ -23,31 +25,62 @@ O personagem escolhido é um **pequeno cavaleiro**: baixinho, 25 anos de idade, 
   - Pluma: Vermelho.
   - Brilho da espada / rastro do ataque: Branco azulado.
 
-## Animações pedidas
+## Animações
 
 | Animação | Desenhos | Repete? | Descrição |
 | --- | --- | --- | --- |
-| Idle1 | 6 | Sim | Cavaleiro parado, em posição de guarda, respirando. |
-| Idle2 | 10 | Não | Variação do parado, usada quando o jogador fica um tempo sem se mexer. |
-| Walk | 6  | Sim | Caminhada normal, com passos curtos e firmes por causa da armadura. |
-| Run | 6 | Sim | Corrida rápida. |
-| Jump | 9 | Não | Pulo completo. |
-| Attack | 8 | Não | Golpe de espada. |
+| Idle1 | 4 | Sim | Cavaleiro parado, em posição de guarda, respirando. |
+| Idle2 | 8 | Não | Variação do parado, tocada quando o jogador fica 5 segundos sem se mexer. |
+| Walk | 6 | Sim | Caminhada normal, com passos curtos e firmes por causa da armadura. |
+| Run | 5 | Sim | Corrida rápida. |
+| Jump | 6 | Não | Pulo completo. |
+| Attack | 6 | Não | Golpe de espada. |
 | Hit | 4 | Não | Reação ao levar dano. |
-| Dead | 10 | Não | Morte do personagem. |
+| Dead | 7 | Não | Morte do personagem. |
 
 ## Frames das animações
 
 ![Frames das animações](frames/Frames.png)
 
+## GIFs
+
+| Idle1 | Idle2 | Walk | Run |
+| --- | --- | --- | --- |
+| ![Idle1](gifs/cavaleiro_idle1.gif) | ![Idle2](gifs/cavaleiro_idle2.gif) | ![Walk](gifs/cavaleiro_walk.gif) | ![Run](gifs/cavaleiro_run.gif) |
+
+| Jump | Attack | Hit | Dead |
+| --- | --- | --- | --- |
+| ![Jump](gifs/cavaleiro_jump.gif) | ![Attack](gifs/cavaleiro_attack.gif) | ![Hit](gifs/cavaleiro_hit.gif) | ![Dead](gifs/cavaleiro_dead.gif) |
+
 ## Requisitos técnicos
 
-| Item | Pedido | 
-| --- | --- | 
-| Tamanho | 256 x 256 | 
-| FPS | 12 | 
-| Formato | Spritesheet |
-| Nomes | personagem_acao_01.png | 
+| Item | Pedido |
+| --- | --- |
+| Tamanho | 256 x 256 por quadro |
+| FPS | 12 |
+| Formato | Spritesheet (uma linha por animação) |
+| Nomes | `cavaleiro_acao_01.png` e `cavaleiro_acao_spritesheet.png` |
+
+## Implementação na Unity 6
+
+1. **Importação:** sprite sheets importadas com *Sprite Mode: Multiple*, *Pixels Per Unit: 256* e *Compression: None*.
+2. **Fatiamento:** cada folha fatiada no *Sprite Editor* com *Grid By Cell Size* de 256 x 256.
+3. **Animation Clips:** um clip por animação, a 12 FPS. Idle1, Walk e Run em loop; Idle2, Jump, Attack, Hit e Dead sem loop.
+4. **Animator Controller:** um estado para cada animação, com Idle1 como estado padrão. As trocas entre animações são feitas pelo script.
+5. **Script `CavaleiroController`:** controla o movimento (Rigidbody 2D), detecta o chão e toca a animação certa para cada ação.
+
+### Controles
+
+| Tecla | Ação |
+| --- | --- |
+| A / D ou setas | Andar (Walk) |
+| Shift + direção | Correr (Run) |
+| Espaço | Pular (Jump) |
+| J | Atacar (Attack) |
+| H | Levar dano (Hit) |
+| K | Morrer (Dead) |
+| R | Reviver |
+| Ficar 5 s parado | Idle2 |
 
 ## Entregas
 
@@ -57,3 +90,16 @@ O personagem escolhido é um **pequeno cavaleiro**: baixinho, 25 anos de idade, 
 4. **Estilo gráfico** Thumbnail – silhueta.
 5. **Implementação** das animações na Unity 6.
 6. **Repositório no GitHub** com o nome `animacao2DII`, contendo toda a documentação e os arquivos do projeto.
+
+## Estrutura do Repositório
+
+```
+animacao2DII/
+├── README.md
+├── .gitignore
+├── frames/            # PNGs exportados do Krita e imagem dos frames
+├── krita/             # arquivos originais .kra
+├── spritesheets/      # uma pasta por animação (folha + quadros soltos)
+├── gifs/              # GIFs de cada animação
+└── projetoAnimacao/   # projeto Unity 6
+```
