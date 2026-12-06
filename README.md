@@ -46,7 +46,7 @@ O personagem escolhido é um **pequeno cavaleiro**: baixinho, 25 anos de idade, 
 
 | Idle1 | Idle2 | Walk | Run |
 | --- | --- | --- | --- |
-| ![Idle1](gifs/cavaleiro_idle1.gif) | ![Idle2](gifs/cavaleiro_idle2.gif) | ![Walk](gifs/cavaleiro_walk.gif) | ![Run](gifs/cavaleiro_run.gif) |
+| ![Idle1](gifs/cavaleiro_idle01.gif) | ![Idle2](gifs/cavaleiro_idle02.gif) | ![Walk](gifs/cavaleiro_walk.gif) | ![Run](gifs/cavaleiro_run.gif) |
 
 | Jump | Attack | Hit | Dead |
 | --- | --- | --- | --- |
