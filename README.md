@@ -50,7 +50,7 @@ O personagem escolhido é um **pequeno cavaleiro**: baixinho, 25 anos de idade, 
 
 | Jump | Attack | Hit | Dead |
 | --- | --- | --- | --- |
-| ![Jump](gifs/cavaleiro_jump.gif) | ![Attack](gifs/cavaleiro_attack.gif) | ![Hit](gifs/cavaleiro_hit.gif) | ![Dead](gifs/cavaleiro_dead.gif) |
+| ![Jump](gifs/cavaleiro_jump.gif) | ![Attack](gifs/cavaleiro_attack.gif) | ![Hit](gifs/cavaleiro_hit.gif) | ![Dead](gifs/cavaleiro_death.gif) |
 
 ## Requisitos técnicos
 
