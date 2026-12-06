@@ -69,7 +69,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 256
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,7 +93,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -134,12 +134,12 @@ TextureImporter:
       name: cavaleiro_attack_spritesheet_0
       rect:
         serializedVersion: 2
-        x: 41
-        y: 1
-        width: 142
-        height: 195
+        x: 0
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -156,12 +156,12 @@ TextureImporter:
       name: cavaleiro_attack_spritesheet_1
       rect:
         serializedVersion: 2
-        x: 281
+        x: 256
         y: 0
-        width: 161
-        height: 198
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -178,12 +178,12 @@ TextureImporter:
       name: cavaleiro_attack_spritesheet_2
       rect:
         serializedVersion: 2
-        x: 561
+        x: 512
         y: 0
-        width: 140
-        height: 191
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -200,12 +200,12 @@ TextureImporter:
       name: cavaleiro_attack_spritesheet_3
       rect:
         serializedVersion: 2
-        x: 679
-        y: 22
-        width: 65
-        height: 156
+        x: 768
+        y: 0
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -222,12 +222,12 @@ TextureImporter:
       name: cavaleiro_attack_spritesheet_4
       rect:
         serializedVersion: 2
-        x: 817
+        x: 1024
         y: 0
-        width: 140
-        height: 191
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -244,12 +244,12 @@ TextureImporter:
       name: cavaleiro_attack_spritesheet_5
       rect:
         serializedVersion: 2
-        x: 1063
+        x: 1280
         y: 0
-        width: 144
-        height: 192
+        width: 256
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -262,33 +262,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: cavaleiro_attack_spritesheet_6
-      rect:
-        serializedVersion: 2
-        x: 1313
-        y: 0
-        width: 142
-        height: 196
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ff1db22cca84f3140800000000000000
-      internalID: 4701556442827313663
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: f2cd7cc36dc63fe4588b9007b22a2aa8
     internalID: 0
     vertices: []
     indices: 
@@ -296,7 +274,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       cavaleiro_attack_spritesheet_0: 7299930430735227431
       cavaleiro_attack_spritesheet_1: 8046152386234736283
@@ -304,7 +284,6 @@ TextureImporter:
       cavaleiro_attack_spritesheet_3: -7636225340631311308
       cavaleiro_attack_spritesheet_4: -1014562526733167546
       cavaleiro_attack_spritesheet_5: -7134169123051833559
-      cavaleiro_attack_spritesheet_6: 4701556442827313663
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
